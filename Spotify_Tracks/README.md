@@ -6,9 +6,9 @@
 ## Downloads
 
 | File | Link |
-|---|---|
-| Notebook (`Template.ipynb`) | [Download](https://raw.githubusercontent.com/Fincarson/ML_Playground/main/Spotify_Tracks/Template.ipynb) · [View on GitHub](https://github.com/Fincarson/ML_Playground/blob/main/Spotify_Tracks/Template.ipynb) |
-| Dataset (`tracks.csv`, ~20 MB) | [Download](https://huggingface.co/datasets/maharshipandya/spotify-tracks-dataset/resolve/main/dataset.csv) · [Dataset page](https://huggingface.co/datasets/maharshipandya/spotify-tracks-dataset) |
+|---|:---:|
+| Notebook (`Template.ipynb`) | [`Download`](https://raw.githubusercontent.com/Fincarson/ML_Playground/main/Spotify_Tracks/Template.ipynb) |
+| Dataset (`tracks.csv`, ~20 MB) | [`Download`](https://huggingface.co/datasets/maharshipandya/spotify-tracks-dataset/resolve/main/dataset.csv), [`Dataset`](https://huggingface.co/datasets/maharshipandya/spotify-tracks-dataset) |
 
 The CSV has an unnamed index column that the notebook drops when loading (`index_col=0`).
 
