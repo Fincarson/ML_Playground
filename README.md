@@ -1,4 +1,4 @@
-# ML_Playground
+<h1 align="center">ML_Playground</h1>
 
 <p>
   <a href="https://colab.research.google.com">
