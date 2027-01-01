@@ -1,0 +1,13 @@
+# Private originals, never published
+_inbox/
+
+# Downloaded data and trained weights
+tracks.csv
+data/
+*.npz
+*.pt
+
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/

@@ -16,4 +16,13 @@ Using [Google Colab](https://colab.research.google.com) is recommended. It's fre
 
 | Title | Topics | Template | Solution | Description |
 |:---:|---|:---:|:---:|:---:|
-| Spotify Tracks | • EDA<br>• PCA<br>• Clustering<br>• Regression<br>• Regularization | [`Download`](https://raw.githubusercontent.com/Fincarson/ML_Playground/main/Spotify_Tracks/Template.ipynb) | - | [`Link`](Spotify_Tracks/) |
+| Spotify Tracks | • EDA<br>• PCA<br>• Clustering<br>• Regression<br>• Regularization | [`Download`](https://raw.githubusercontent.com/Fincarson/ML_Playground/main/Spotify_Tracks/Template.ipynb) | [`Download`](https://raw.githubusercontent.com/Fincarson/ML_Playground/main/Spotify_Tracks/Solution.ipynb) | [`Link`](Spotify_Tracks/) |
+| Spotify Genres | • k-NN<br>• Naive Bayes<br>• Trees and forests<br>• SVM<br>• Imbalanced data | [`Download`](https://raw.githubusercontent.com/Fincarson/ML_Playground/main/Spotify_Genres/Template.ipynb) | [`Download`](https://raw.githubusercontent.com/Fincarson/ML_Playground/main/Spotify_Genres/Solution.ipynb) | [`Link`](Spotify_Genres/) |
+| Oracle Characters | • Neural networks<br>• Vanishing gradients<br>• Optimizers<br>• Weight decay | [`Download`](https://raw.githubusercontent.com/Fincarson/ML_Playground/main/Oracle_Characters/Template.ipynb) | [`Download`](https://raw.githubusercontent.com/Fincarson/ML_Playground/main/Oracle_Characters/Solution.ipynb) | [`Link`](Oracle_Characters/) |
+| Oracle Diffusion | • Autoencoders<br>• U-Net<br>• Diffusion models<br>• Image repair | [`Download`](https://raw.githubusercontent.com/Fincarson/ML_Playground/main/Oracle_Diffusion/Template.ipynb) | [`Download`](https://raw.githubusercontent.com/Fincarson/ML_Playground/main/Oracle_Diffusion/Solution.ipynb) | [`Link`](Oracle_Diffusion/) |
+
+<br>
+
+## License
+
+The code and text in this repo are released under the [MIT License](LICENSE). The datasets are not part of this repo. They belong to their authors and keep their own licenses, which are credited in each project's README.

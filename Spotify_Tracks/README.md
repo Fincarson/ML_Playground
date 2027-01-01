@@ -1,13 +1,14 @@
 # Spotify Tracks: Exploratory Analysis of a Music Catalog
 
-**Status:** data loading done; analysis steps 0–5 not started.
+**Status:** complete. Start from the template, or read the solution.
 **Tools:** Python, pandas, NumPy, SciPy, scikit-learn, matplotlib.
 
 ## Downloads
 
 | File | Link |
 |---|:---:|
-| Notebook (`Template.ipynb`) | [`Download`](https://raw.githubusercontent.com/Fincarson/ML_Playground/main/Spotify_Tracks/Template.ipynb) |
+| Template (`Template.ipynb`) | [`Download`](https://raw.githubusercontent.com/Fincarson/ML_Playground/main/Spotify_Tracks/Template.ipynb) |
+| Solution (`Solution.ipynb`) | [`Download`](https://raw.githubusercontent.com/Fincarson/ML_Playground/main/Spotify_Tracks/Solution.ipynb) |
 | Dataset (`tracks.csv`, ~20 MB) | [`Download`](https://huggingface.co/datasets/maharshipandya/spotify-tracks-dataset/resolve/main/dataset.csv), [`Dataset`](https://huggingface.co/datasets/maharshipandya/spotify-tracks-dataset) |
 
 The CSV has an unnamed index column that the notebook drops when loading (`index_col=0`).
@@ -18,7 +19,7 @@ The CSV has an unnamed index column that the notebook drops when loading (`index
 
 An exploratory analysis of the [Spotify Tracks Dataset](https://huggingface.co/datasets/maharshipandya/spotify-tracks-dataset): 114,000 track-genre listings with 20 columns (track metadata, genre, popularity, and audio features such as danceability, energy, and valence).
 
-The notebook is [Template.ipynb](Template.ipynb). It currently handles data loading only; the analysis is still to be built.
+[Template.ipynb](Template.ipynb) only loads the data, so you can build the analysis yourself with the steps below. [Solution.ipynb](Solution.ipynb) is my version, with all outputs saved.
 
 <br>
 
@@ -68,7 +69,7 @@ Not every field can be assumed to be measured correctly. Things to check:
 
 <br>
 
-## TODO
+## Steps
 
 **0. Expectations first**
 - Before looking at the data, write down two testable expectations, one suspected data-quality problem, and a predicted RMSE for each regression target.
@@ -100,11 +101,21 @@ Not every field can be assumed to be measured correctly. Things to check:
 
 <br>
 
+## What I found
+
+- **The data needs cleaning first.** 24,259 rows repeat a `track_id`, 16,299 tracks sit in two or more genres, and 164 rows have an impossible zero in tempo, time signature or duration. 89,578 unique tracks remain after cleaning.
+- **Five principal components** explain 80% of the variance of the nine audio features. Without standardizing, tempo alone takes 97%, only because of its units.
+- **The clusters are stable but not sharply separated.** k-means with k = 7 gives almost the same groups with other seeds and subsamples (adjusted Rand index above 0.97), and a silhouette of 0.195 against 0.123 on shuffled data.
+- **Energy is predictable, popularity is not.** Linear regression reaches R² = 0.78 for energy and 0.03 for popularity. Genre alone explains 33% of the variance in popularity.
+- **Ridge only matters with little data.** It changes nothing on the full training set, but with 100 songs and polynomial features it cuts the test RMSE from 1.07 to 0.14.
+
+<br>
+
 ## How to run
 
 ### Option 1: Google Colab
 
-1. [Open the notebook in Colab](https://colab.research.google.com/github/Fincarson/ML_Playground/blob/main/Spotify_Tracks/Template.ipynb). Or go to [colab.research.google.com](https://colab.research.google.com), choose **File → Open notebook → GitHub**, and paste the repo URL.
+1. Open the [template](https://colab.research.google.com/github/Fincarson/ML_Playground/blob/main/Spotify_Tracks/Template.ipynb) or the [solution](https://colab.research.google.com/github/Fincarson/ML_Playground/blob/main/Spotify_Tracks/Solution.ipynb) in Colab. Or go to [colab.research.google.com](https://colab.research.google.com), choose **File → Open notebook → GitHub**, and paste the repo URL.
 2. Choose **Runtime → Run all**. The libraries are preinstalled, and `tracks.csv` downloads automatically.
 
 No GPU is needed.
