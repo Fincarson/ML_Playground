@@ -26,3 +26,14 @@ Using [Google Colab](https://colab.research.google.com) is recommended. It's fre
 ## License
 
 The code and text in this repo are released under the [MIT License](LICENSE). The datasets are not part of this repo. They belong to their authors and keep their own licenses, which are credited in each project's README.
+
+<br>
+
+## Other Similar Repositories
+
+Check out these repos, they have a similar collection of projects:
+
+- [`Applied AI & Machine Learning Labs`](https://github.com/weiillen/ai-ml-coursework) by [@weiillen](https://github.com/weiillen)
+- [`Machine-Learning-Basics`](https://github.com/jthiadi/Machine-Learning-Basics) by [@jthiadi](https://github.com/jthiadi)
+- [`Introduction-to-Machine-Learning-HW`](https://github.com/kennethzhang31/Introduction-to-Machine-Learning-HW) by [@kennethzhang31](https://github.com/kennethzhang31)
+- [`Machine Learning 2022 Spring`](https://github.com/virginiakm1988/ML2022-Spring) by [@virginiakm1988](https://github.com/virginiakm1988)
